@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tbr-navy: #060d1b;
+  --color-tbr-navy-light: #0c1527;
+  --color-tbr-blue: #0066ff;
+  --color-tbr-blue-light: #4d94ff;
+  --color-tbr-blue-glow: rgba(0, 102, 255, 0.12);
+  --color-tbr-cyan: #00d4ff;
+  --color-tbr-white: #f0f4f8;
+  --color-tbr-white-dim: #c8d4e0;
+  --color-tbr-gray: #7a8ba4;
+  --color-tbr-gray-muted: #4a5568;
+  --color-tbr-dark: #0a1120;
+  --color-tbr-card: rgba(15, 23, 42, 0.6);
+  --color-tbr-card-hover: rgba(20, 30, 52, 0.8);
+  --color-tbr-border: rgba(255, 255, 255, 0.06);
+  --color-tbr-border-hover: rgba(255, 255, 255, 0.12);
+  --color-tbr-surface: rgba(255, 255, 255, 0.03);
+
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-tbr-dark);
+  color: var(--color-tbr-white);
+}
+
+.glass-card {
+  background: var(--color-tbr-card);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-tbr-border);
+  transition: border-color 0.2s;
+}
+.glass-card:hover {
+  border-color: var(--color-tbr-border-hover);
+}
+
+.glow-blue {
+  box-shadow: 0 0 20px rgba(0, 102, 255, 0.15), 0 0 40px rgba(0, 102, 255, 0.05);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--color-tbr-cyan), var(--color-tbr-blue-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.08); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.15); }

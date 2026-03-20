@@ -1,0 +1,626 @@
+{
+  "project": "Team Blue Rising",
+  "total_media": 4,
+  "total_videos": 4,
+  "total_images": 0,
+  "total_duration_seconds": 0,
+  "last_updated": "2026-03-10T15:55:42.400128",
+  "analysis_method": "gemini",
+  "media": [
+    {
+      "file": {
+        "path": "/Users/kankanaray/Downloads/drive-download-20260309T145720Z-1-001/EVS-BLUE RISING-142A.mp4",
+        "name": "EVS-BLUE RISING-142A.mp4",
+        "hash": "e69bd5695b03"
+      },
+      "media_type": "video",
+      "technical": {
+        "error": "ffprobe not installed. Install ffmpeg: brew install ffmpeg"
+      },
+      "ai_analysis": {
+        "summary": "This video clip showcases a high-speed powerboat race. A distinct black, white, orange, and blue racing powerboat, labeled 'TEAM BLUE RISING', is seen navigating a course, making a sharp turn around a buoy with significant spray, and then speeding across the water, creating a long white wake.",
+        "scenes": [
+          {
+            "timestamp_start": "00:00",
+            "timestamp_end": "00:15",
+            "description": "The powerboat speeds across the water from left to right, creating a large white wake. A jet ski is visible in the distant background. The camera pans to follow the boat as it approaches a red buoy, indicating an upcoming turn.",
+            "visual_elements": [
+              "high-speed powerboat",
+              "white wake/spray",
+              "open water",
+              "distant coastline with palm trees and buildings",
+              "red buoy",
+              "jet ski"
+            ],
+            "mood": "energetic",
+            "camera_movement": "pan",
+            "shot_type": "wide"
+          },
+          {
+            "timestamp_start": "00:15",
+            "timestamp_end": "00:30",
+            "description": "The powerboat executes a sharp, high-speed turn around a red conical buoy (marked 'E'), kicking up a dramatic and massive spray as it changes direction and points more towards the camera. Its unique catamaran-like hull design is more visible.",
+            "visual_elements": [
+              "high-speed powerboat mid-turn",
+              "massive water spray",
+              "red conical buoy (marked 'E')",
+              "red and white striped buoy (blurred foreground)",
+              "open water",
+              "blurred distant background"
+            ],
+            "mood": "dramatic",
+            "camera_movement": "pan",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "00:30",
+            "timestamp_end": "01:10",
+            "description": "The powerboat accelerates and speeds across the water from left to right, with the camera smoothly tracking its side profile. The boat appears to be hydroplaning on its foils, creating a substantial white wake behind it. Other buoys and a distant boat are visible in the background, suggesting a larger race course.",
+            "visual_elements": [
+              "high-speed powerboat (side profile)",
+              "substantial white wake/spray",
+              "open water",
+              "blurred distant coastline",
+              "yellow conical buoy",
+              "red cylindrical buoy",
+              "distant powerboat"
+            ],
+            "mood": "exhilarating",
+            "camera_movement": "pan",
+            "shot_type": "medium"
+          }
+        ],
+        "people": [
+          "one person (driver) in the powerboat with a helmet visible",
+          "one person on a jet ski in the distant background (less distinct)"
+        ],
+        "dialogue_or_narration": "none",
+        "text_on_screen": [
+          "TEAM BLUE RISING",
+          "PIF",
+          "EX 27"
+        ],
+        "dominant_colors": [
+          "blue",
+          "white",
+          "orange",
+          "black",
+          "gold"
+        ],
+        "overall_mood": "energetic",
+        "energy_level": "very-high",
+        "suggested_use": [
+          "action highlight",
+          "hype reel",
+          "sports event coverage",
+          "B-roll for racing"
+        ],
+        "audio_description": "Silent clip. Actions suggest loud engine noise and water splashing sounds.",
+        "quality_notes": "The footage is stable and clear, with effective panning that keeps the fast-moving boat in sharp focus while blurring the background to emphasize speed."
+      },
+      "indexed_at": "2026-03-09T21:17:15.110271",
+      "method": "gemini"
+    },
+    {
+      "file": {
+        "path": "/Users/kankanaray/Downloads/drive-download-20260309T145720Z-1-001/EVS-BLUE RISING-148A.mp4",
+        "name": "EVS-BLUE RISING-148A.mp4",
+        "hash": "658f90df543e"
+      },
+      "media_type": "video",
+      "technical": {
+        "error": "ffprobe not installed. Install ffmpeg: brew install ffmpeg"
+      },
+      "ai_analysis": {
+        "summary": "The video captures a high-speed powerboat, 'TEAM BLUE RISING' #27, as it navigates a race course, creating significant spray. The boat is shown initially approaching a buoy, then accelerating rapidly across the frame, highlighting its speed and agility, before turning sharply around a series of buoys.",
+        "scenes": [
+          {
+            "timestamp_start": "00:00",
+            "timestamp_end": "00:08",
+            "description": "The powerboat 'TEAM BLUE RISING' #27 is seen approaching from the right, kicking up spray, as it begins to navigate around a red and white checkered buoy. Other boats and a jet ski are visible in the distant background.",
+            "visual_elements": [
+              "powerboat",
+              "water spray",
+              "red and white checkered buoy",
+              "red cylindrical buoy",
+              "distant white boat",
+              "distant jet ski",
+              "ocean",
+              "distant beach and buildings"
+            ],
+            "mood": "energetic",
+            "camera_movement": "pan",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "00:08",
+            "timestamp_end": "00:16",
+            "description": "The powerboat, now traveling left to right, accelerates, lifting its bow slightly out of the water and leaving a strong wake of spray. The camera tracks its movement.",
+            "visual_elements": [
+              "powerboat",
+              "water spray",
+              "ocean",
+              "distant red buoy",
+              "distant orange buoys"
+            ],
+            "mood": "energetic",
+            "camera_movement": "tracking",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "00:16",
+            "timestamp_end": "00:26",
+            "description": "The powerboat maintains high speed, moving left to right across the frame, with its hull visibly skimming the water's surface, creating a continuous sheet of spray from the stern.",
+            "visual_elements": [
+              "powerboat 'TEAM BLUE RISING' #27",
+              "water spray",
+              "ocean",
+              "distant blurred land"
+            ],
+            "mood": "energetic",
+            "camera_movement": "tracking",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "00:26",
+            "timestamp_end": "00:36",
+            "description": "A slightly closer shot of the powerboat as it speeds from left to right, showing more detail of its design and the spray it generates.",
+            "visual_elements": [
+              "powerboat 'TEAM BLUE RISING' #27",
+              "water spray",
+              "ocean"
+            ],
+            "mood": "energetic",
+            "camera_movement": "tracking",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "00:36",
+            "timestamp_end": "00:49",
+            "description": "The powerboat passes a stack of orange inflatable buoys, with the spray splashing high around the stern as it continues its high-speed run.",
+            "visual_elements": [
+              "powerboat 'TEAM BLUE RISING' #27",
+              "water spray",
+              "stacked orange buoys",
+              "ocean"
+            ],
+            "mood": "energetic",
+            "camera_movement": "tracking",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "00:49",
+            "timestamp_end": "01:09",
+            "description": "The powerboat approaches another stack of orange buoys head-on, then executes a sharp turn to the left around them, kicking up a large amount of spray and showing the boat's dynamic movement.",
+            "visual_elements": [
+              "powerboat 'TEAM BLUE RISING' #27",
+              "water spray",
+              "stacked orange buoys marked 'MARK BOT'",
+              "ocean"
+            ],
+            "mood": "energetic",
+            "camera_movement": "pan",
+            "shot_type": "medium"
+          }
+        ],
+        "people": [
+          "person in a racing helmet and suit (driver)"
+        ],
+        "dialogue_or_narration": "none",
+        "text_on_screen": [
+          "TEAM BLUE RISING",
+          "PIF",
+          "EL Racing",
+          "VSC",
+          "27",
+          "MARK BOT (on buoy)"
+        ],
+        "dominant_colors": [
+          "blue",
+          "white",
+          "orange",
+          "black",
+          "gold",
+          "grey"
+        ],
+        "overall_mood": "energetic",
+        "energy_level": "very-high",
+        "suggested_use": [
+          "action highlight",
+          "hype reel",
+          "sports montage",
+          "event coverage"
+        ],
+        "audio_description": "Loud powerboat engine noise, water splashing sounds.",
+        "quality_notes": "None"
+      },
+      "indexed_at": "2026-03-09T21:20:40.608567",
+      "method": "gemini"
+    },
+    {
+      "file": {
+        "path": "/Users/kankanaray/Downloads/drive-download-20260309T145720Z-1-001/EVS-I CLEAN TX-121I.mp4",
+        "name": "EVS-I CLEAN TX-121I.mp4",
+        "hash": "6b85a54ffb33"
+      },
+      "media_type": "video",
+      "technical": {
+        "error": "ffprobe not installed. Install ffmpeg: brew install ffmpeg"
+      },
+      "ai_analysis": {
+        "summary": "This clip features a high-speed hydrofoil racing boat, Team Blue Rising with John Peters, navigating a racecourse. The footage includes aerial views of the boat in action, dynamic tracking shots showcasing its speed and foiling, and immersive onboard POV shots capturing the driver's perspective and water splashes. The clip highlights precise driving and the boat's balance as it sets a competitive lap time.",
+        "scenes": [
+          {
+            "timestamp_start": "00:00",
+            "timestamp_end": "00:01",
+            "description": "An aerial wide shot shows a racing boat making a turn on a calm body of water, marked with red buoys. Docks with several yachts and a city skyline are visible in the background.",
+            "visual_elements": [
+              "racing boat",
+              "water",
+              "red buoys",
+              "docks",
+              "yachts",
+              "city skyline",
+              "green buoys",
+              "orange buoys"
+            ],
+            "mood": "energetic",
+            "camera_movement": "drone",
+            "shot_type": "aerial"
+          },
+          {
+            "timestamp_start": "00:01",
+            "timestamp_end": "00:06",
+            "description": "An onboard POV shot from the front of the racing boat, showing its bow cutting through the water, leaving a white wake. The city skyline with buildings under construction is in the background, and red buoys line the course.",
+            "visual_elements": [
+              "boat bow",
+              "water",
+              "wake",
+              "red buoys",
+              "city skyline",
+              "construction buildings"
+            ],
+            "mood": "tense",
+            "camera_movement": "static",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "00:06",
+            "timestamp_end": "00:11",
+            "description": "An aerial shot of the boat from above, showing it making a wide, arcing turn on the racecourse. Graphics display 'KUEHNE+NAGEL' and 'TBR' on the water. Other buoys and the coastline are visible.",
+            "visual_elements": [
+              "racing boat",
+              "wake",
+              "race course markings (dashed lines)",
+              "buoys (pink, red)",
+              "water",
+              "coastline",
+              "harbor"
+            ],
+            "mood": "energetic",
+            "camera_movement": "drone",
+            "shot_type": "aerial"
+          },
+          {
+            "timestamp_start": "00:11",
+            "timestamp_end": "00:21",
+            "description": "A dynamic tracking shot from the side shows the racing boat speeding across the water, its hull slightly out of the water due to foiling, creating a large white spray. The background of buildings and coastline is blurred.",
+            "visual_elements": [
+              "racing boat (white, orange, blue, black)",
+              "large wake/spray",
+              "water",
+              "blurry coastline",
+              "buoys (red, green)"
+            ],
+            "mood": "very-high energy",
+            "camera_movement": "tracking",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "00:21",
+            "timestamp_end": "00:43",
+            "description": "An onboard POV shot from inside the cockpit, looking out as the boat navigates around red buoys. Water splashes onto the camera lens/windshield, momentarily obscuring the view. Distant city buildings are visible.",
+            "visual_elements": [
+              "boat cockpit view",
+              "dashboard elements",
+              "water",
+              "red buoys",
+              "city buildings",
+              "water splashing"
+            ],
+            "mood": "immersive",
+            "camera_movement": "static",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "00:43",
+            "timestamp_end": "00:49",
+            "description": "An aerial wide shot shows the boat completing a long, curved section of the racecourse, leaving a distinct white wake. Various buoys (red, yellow) mark the track, with land and a harbor in the background.",
+            "visual_elements": [
+              "racing boat",
+              "long wake",
+              "race course buoys (red, yellow, pink)",
+              "water",
+              "coastline",
+              "harbor"
+            ],
+            "mood": "strategic",
+            "camera_movement": "drone",
+            "shot_type": "aerial"
+          },
+          {
+            "timestamp_start": "00:49",
+            "timestamp_end": "00:59",
+            "description": "Another dynamic tracking shot from the side shows the racing boat speeding past, lifting out of the water on its foils. The background of buildings and moored yachts is blurred due to speed.",
+            "visual_elements": [
+              "racing boat (white, orange, blue, black)",
+              "wake/spray",
+              "water",
+              "blurry buildings",
+              "moored yachts",
+              "buoys (red, yellow)"
+            ],
+            "mood": "very-high energy",
+            "camera_movement": "tracking",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "00:59",
+            "timestamp_end": "01:09",
+            "description": "An onboard POV shot from the cockpit, similar to an earlier scene, showing the boat moving through the water past buoys, with city structures in the distance. Sunlight glare is visible on the windshield.",
+            "visual_elements": [
+              "boat cockpit view",
+              "dashboard elements",
+              "water",
+              "red buoys",
+              "city buildings",
+              "sunlight glare",
+              "water splashing"
+            ],
+            "mood": "immersive",
+            "camera_movement": "static",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "01:09",
+            "timestamp_end": "01:13",
+            "description": "A close-up front view of the racing boat making a tight turn around a red buoy, generating a massive splash of water as it maneuvers. The foils are clearly visible.",
+            "visual_elements": [
+              "racing boat (white, orange, blue, black)",
+              "massive water splash",
+              "red buoy",
+              "striped buoy",
+              "foils"
+            ],
+            "mood": "dramatic",
+            "camera_movement": "static",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "01:13",
+            "timestamp_end": "01:19",
+            "description": "An aerial wide shot showing the boat accelerating away from a turn, leaving a long, straight white wake behind it. Docks and yachts are visible in the background.",
+            "visual_elements": [
+              "racing boat",
+              "long white wake",
+              "water",
+              "pink buoys",
+              "docks",
+              "yachts"
+            ],
+            "mood": "energetic",
+            "camera_movement": "drone",
+            "shot_type": "aerial"
+          },
+          {
+            "timestamp_start": "01:19",
+            "timestamp_end": "01:25",
+            "description": "A close-up of the driver, John Peters, inside the cockpit, wearing a helmet and racing suit. He looks forward with a focused expression. 'TEAM BLUE RISING' and 'PIF' logos are visible inside the cockpit.",
+            "visual_elements": [
+              "driver (man with mustache)",
+              "racing helmet",
+              "racing suit",
+              "cockpit interior",
+              "dashboard",
+              "logos ('TEAM BLUE RISING', 'PIF')",
+              "sunlight flare"
+            ],
+            "mood": "focused",
+            "camera_movement": "static",
+            "shot_type": "close-up"
+          }
+        ],
+        "people": [
+          "Man with a mustache in a racing helmet and suit (John Peters, driver for Team Blue Rising)"
+        ],
+        "dialogue_or_narration": "is on. John Peters made the first move, looking like he's going to get the best course position. trying to keep up on that foil. Let's see how balanced he can be going into this first set of turns because this is basically where the lap time is won or lost in this first bit after the fast bit of the the start finish straight. Nice piece of driving there on board as we go with Team Blue Rising, John Peters out of the USA doing a great job, taking it on board. Look at him working the boost and the throttle at the same time. How do you like his numbers as far as ride height and trim? He's looking pretty good. I think there's very minimal adjustment going on the trim, which means he's probably comfortable with the way that the the race boat is sitting out of the water on the foil. He's really adjusting the prop with that trim to keep it balanced. He's not having to do too much. And you can see it right there. it's almost perfectly parallel with the water line. just gliding, or yeah, flying across, that's why we call them race boats. So the foiling is working here as we are now still 19 minutes away after that short delay to get the smart markers back into place. And Team Blue Rising will come in and set the line to beat, the time to beat, I should say. And look at this. Comes across the line. Look at that, 10740. Now, who is next on the water?",
+        "text_on_screen": [
+          "TBR",
+          "KUEHNE+NAGEL",
+          "ALULA",
+          "PIF",
+          "TEAM BLUE RISING"
+        ],
+        "dominant_colors": [
+          "blue",
+          "white",
+          "orange",
+          "black",
+          "green",
+          "red"
+        ],
+        "overall_mood": "energetic",
+        "energy_level": "very-high",
+        "suggested_use": [
+          "hype reel",
+          "action highlight",
+          "b-roll",
+          "intro sequence"
+        ],
+        "audio_description": "Fast-paced, energetic music with a driving beat accompanies the visuals, overlaid with the distinct sound of high-performance racing boat engines. A male commentator provides ongoing narration describing the race action, driver's performance, and technical aspects of the boat.",
+        "quality_notes": "Water splashes are visible on the onboard camera lens in several shots, temporarily affecting clarity. Some scenes feature slight sun flare on the windshield, particularly in the final driver close-up.",
+        "_token_usage": {
+          "prompt_tokens": 25780,
+          "response_tokens": 2319,
+          "total_tokens": 30801
+        }
+      },
+      "indexed_at": "2026-03-10T15:55:41.864657",
+      "method": "gemini"
+    },
+    {
+      "file": {
+        "path": "/Users/kankanaray/Downloads/drive-download-20260309T145720Z-1-001/EVS-I RF5-351I.mp4",
+        "name": "EVS-I RF5-351I.mp4",
+        "hash": "b69852811a6d"
+      },
+      "media_type": "video",
+      "technical": {
+        "error": "ffprobe not installed. Install ffmpeg: brew install ffmpeg"
+      },
+      "ai_analysis": {
+        "summary": "The clip features an interview with a male racer, John Peters, from Team Blue Rising, standing on a floating dock amidst electric boats. He discusses his race performance and his team's efforts, with a hint of humor about an air freshener being their secret. The interview concludes with him walking away and interacting with other team members.",
+        "scenes": [
+          {
+            "timestamp_start": "00:00",
+            "timestamp_end": "00:07",
+            "description": "A woman holding a microphone interviews a man wearing sunglasses and a white t-shirt. They are on a floating dock with electric boats in the background.",
+            "visual_elements": [
+              "woman (interviewer)",
+              "man (John Peters)",
+              "microphone (blue with 'E1' logo)",
+              "sunglasses",
+              "white t-shirt ('Team Blue Rising' text, 'E1' logo, dark graphic)",
+              "gold chain",
+              "floating dock",
+              "electric boats",
+              "water",
+              "boats in background",
+              "distant buildings"
+            ],
+            "mood": "calm",
+            "camera_movement": "static",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "00:07",
+            "timestamp_end": "00:15",
+            "description": "The interview continues, focusing on John Peters as he listens and then begins to speak. He briefly adjusts his sunglasses.",
+            "visual_elements": [
+              "woman (interviewer)",
+              "man (John Peters)",
+              "microphone (blue with 'E1' logo)",
+              "sunglasses",
+              "white t-shirt ('Team Blue Rising' text, 'E1' logo, dark graphic)",
+              "gold chain",
+              "floating dock",
+              "electric boats",
+              "water",
+              "boats in background",
+              "distant buildings"
+            ],
+            "mood": "informative",
+            "camera_movement": "static",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "00:15",
+            "timestamp_end": "00:37",
+            "description": "John Peters animatedly explains his strategy and performance, using hand gestures while the interviewer holds the microphone.",
+            "visual_elements": [
+              "man (John Peters)",
+              "microphone (blue with 'E1' logo)",
+              "sunglasses",
+              "white t-shirt ('Team Blue Rising' text, 'E1' logo, dark graphic)",
+              "gold chain",
+              "floating dock",
+              "electric boats",
+              "water",
+              "boats in background",
+              "distant buildings"
+            ],
+            "mood": "engaged",
+            "camera_movement": "static",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "00:37",
+            "timestamp_end": "01:09",
+            "description": "The interview continues with John Peters discussing his team's support and humorously mentioning an air freshener.",
+            "visual_elements": [
+              "man (John Peters)",
+              "microphone (blue with 'E1' logo)",
+              "sunglasses",
+              "white t-shirt ('Team Blue Rising' text, 'E1' logo, dark graphic)",
+              "gold chain",
+              "floating dock",
+              "electric boats",
+              "water",
+              "other team members in background",
+              "distant buildings"
+            ],
+            "mood": "humorous",
+            "camera_movement": "static",
+            "shot_type": "medium"
+          },
+          {
+            "timestamp_start": "01:09",
+            "timestamp_end": "01:26",
+            "description": "John Peters finishes the interview, smiles, and walks away, adjusting his sunglasses. He then interacts with two other male team members, laughing.",
+            "visual_elements": [
+              "man (John Peters)",
+              "sunglasses",
+              "white t-shirt ('Team Blue Rising' text, 'E1' logo, dark graphic)",
+              "gold chain",
+              "interviewer (walking away)",
+              "two other men (team members) in white t-shirts and dark shorts/trousers",
+              "wooden dock",
+              "white umbrellas",
+              "banners ('UIM E1 World Championship')",
+              "water",
+              "boats in background",
+              "equipment boxes"
+            ],
+            "mood": "lighthearted",
+            "camera_movement": "tracking",
+            "shot_type": "medium"
+          }
+        ],
+        "people": [
+          "woman with long blonde hair, wearing a blue and green palm leaf patterned shirt, holding a blue microphone with 'E1' logo",
+          "man with short brown hair and a mustache, wearing black sunglasses, a white t-shirt with orange trim and 'TEAM BLUE RISING' text, and a gold chain (John Peters)",
+          "man in white t-shirt and black cap, standing behind John Peters",
+          "man in black t-shirt and sunglasses, standing next to John Peters",
+          "various other crew members in orange and white shirts in the background"
+        ],
+        "dialogue_or_narration": "John Peters: the one man show this weekend. It was your race out there. Didn't get the finish I think that you probably wanted, but you were able to get out there and put down some laps. You know, actually that's exactly what we wanted. Uh what we had here is because if we were ineligible for the next heat, we were aiming for the fastest lap. Uh today is just all about points and so we actually set up uh two laps in in that sequence of six for specifically two qualifying laps. And so, we laid down some stuff uh that might hold up for the rest of the day. Um it's winds coming in, weather's coming in, so we'll see. I'm all confident in what you have to bring. What is your team doing behind the scenes to make sure to give you that pace? Well, you know, it's been uh it's been very, very, very heartwarming. The whole time here with this new crew. Uh they've been checking everything. They've been going through everything. I've never had a cockpit smell so good. And uh when you're sweaty and gross during the middle of the day, uh it's pretty sweet to be able to have that nice smell. I think it's like one of those pine tree holders that they put in the review mirror. It's one of those, so it's good. That could be the secret to Team Blue Rising this weekend, is an air freshener. You know, maybe, we'll see. Thank you, John. Thank you. Thank you guys.",
+        "text_on_screen": [
+          "TEAM BLUE RISING",
+          "E1",
+          "UIM E1 World Championship presented by PIF",
+          "Saudi Water Sports & Diving Federation"
+        ],
+        "dominant_colors": [
+          "white",
+          "blue",
+          "orange",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "overall_mood": "positive",
+        "energy_level": "medium",
+        "suggested_use": [
+          "interview clip",
+          "behind-the-scenes",
+          "racer profile",
+          "promotional content"
+        ],
+        "audio_description": "Clear dialogue from the interviewer and John Peters. Background sounds include ambient outdoor noises, distant conversations, and slight water sounds, indicative of a busy dockside environment. There is also a light, jovial background music track that starts from 00:00 to 00:05 then plays again softly from 01:10 onwards, creating a lively atmosphere.",
+        "quality_notes": "None."
+      },
+      "indexed_at": "2026-03-09T21:26:41.479282",
+      "method": "gemini"
+    }
+  ]
+}

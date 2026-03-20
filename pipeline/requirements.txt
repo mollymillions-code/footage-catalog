@@ -1,0 +1,8 @@
+google-genai>=1.0.0
+Pillow>=10.0.0
+# Optional: for Claude method
+# anthropic>=0.40.0
+# Optional: for Twelve Labs method
+# twelvelabs>=0.3.0
+# Optional: for audio transcription
+# openai-whisper>=20231117
